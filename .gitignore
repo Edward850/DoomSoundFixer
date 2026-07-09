@@ -1,0 +1,13 @@
+[Bb]in/
+[Oo]bj/
+X64/
+x64/
+X86/
+x86/
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.log
+*.tlog
